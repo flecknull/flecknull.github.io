@@ -1,4 +1,4 @@
-# flecknull.github.io
+# hfc-mikey.github.io
 
 Personal site of Saju Suresh (Mikey). Plain HTML, CSS and WebGL, with no build step.
 
